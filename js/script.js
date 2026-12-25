@@ -1,5 +1,5 @@
 // IMPORTANT: Replace this with your WhatsApp number in international format, without + or spaces.
-const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+const WHATSAPP_NUMBER = "918347106851";
 
 const nav = document.getElementById("nav");
 const menuToggle = document.getElementById("menuToggle");
